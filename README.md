@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full-stack developer with more than 11 years of industry experience. Worked as tech lead managing 11 + people for more than 4 years in globally distributed start-ups. Responsible for core products that generate millions of dollars of revenue every year. Current Duke MEM student, also a WEB3 Solidity enthusiast, seeking to leverage deep full-stack and leadership experience toward designing, developing, and scaling blockchain-based applications.
+Full-stack developer with more than 11 years of industry experience. Worked as tech lead managing 11 + people for more than 4 years in globally distributed start-ups. Current Duke MEM student, also a creator.
 
 
 ## 🌐 Socials:
