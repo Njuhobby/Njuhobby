@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full-stack developer with more than 11 years of industry experience. Worked as tech lead managing 11 + people for more than 4 years in globally distributed start-ups. Current Duke MEM student, also a creator.
+Full-stack developer with more than 12 years of industry experience. Worked as tech lead managing 11 + people for more than 5 years in globally distributed start-ups. .Net and JS (including TS) enthusiast!!. Current Duke MEM student, also a creator.
 
 
 ## 🌐 Socials:
